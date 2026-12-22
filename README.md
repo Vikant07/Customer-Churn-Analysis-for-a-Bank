@@ -132,29 +132,28 @@ leakage/data-quality check because its timing is unknown and it is
 almost identical to the churn outcome. Satisfaction score is descriptive
 pending confirmation of survey timing and coverage.
 
-## Suggested Repository Structure
+## Repository Structure
 
-Use this structure if it matches the files you are publishing; rename
-the paths to match your actual repository.
+The following paths are present in this repository:
 
-``` text
-bank-customer-churn-analysis/
+```text
+.
 ├── README.md
+├── Bank_Customer_Churn_Business_Problem.pdf
 ├── data/
-│   └── Bank Customer Churn.csv
+│   └── Customer-Churn-Records.csv
 ├── notebooks/
-│   └── bank_customer_churn_eda.ipynb
+│   └── bank-customer-churn-analysis.ipynb
 ├── sql/
-│   └── bank_customer_churn_analysis.sql
+│   └── Bank_Customer_Churn_SQL_Analysis.sql
 ├── powerbi/
-│   └── bank_customer_churn_dashboard.pbix
+│   ├── CUSTOMER CHURN ANALYSIS.pbix
+│   └── image.png
 └── reports/
-    └── Bank_Customer_Churn_Management_Report.pdf
+    ├── Bank_Customer_Churn_Management_Report.pdf
+    ├── Bank_Customer_Churn_Executive_Presentation.pdf
+    └── Bank_Customer_Churn_Executive_ppt.pptx
 ```
-
-Do not upload confidential or restricted customer data. If the dataset
-is subject to a licence or usage terms, follow those terms and link to
-the original source rather than redistributing it without permission.
 
 ## How to Reproduce the Analysis
 
